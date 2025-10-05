@@ -1,0 +1,26 @@
+GET http://127.0.0.1:8000/api/categories/
+
+
+###
+
+GET http://127.0.0.1:8000/api/products/
+
+
+###
+
+GET http://127.0.0.1:8000/api/cart/
+
+
+###
+
+GET http://127.0.0.1:8000/api/orders/
+
+
+###
+
+GET http://127.0.0.1:8000/api/reviews/
+
+
+###
+
+GET http://127.0.0.1:8000/api/promotions/
